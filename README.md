@@ -133,11 +133,11 @@ Tools that act as the execution layer for experiments, data workflows, and resea
 - [AutoNumerics](https://github.com/Daviddjddu/Autonumerics) ![](https://img.shields.io/github/stars/Daviddjddu/Autonumerics.svg?cacheSeconds=172800) - Multi-agent pipeline that turns natural-language PDE problems into executable numerical solvers with residual-based verification.
 - [expflow](https://github.com/diamond2nv/expflow) ![](https://img.shields.io/github/stars/diamond2nv/expflow.svg?cacheSeconds=172800) - Experiment workflow orchestration toolkit with CLI-driven training, hyperparameter optimization, and observability integrations.
 - [Kapso](https://github.com/Leeroo-AI/kapso) ![](https://img.shields.io/github/stars/Leeroo-AI/kapso.svg?cacheSeconds=172800) - Long-running agents that optimize AI and Data systems, and learn from every experience. \#1 open-source on MLE-Bench; ALE-Bench; RelBench.
+- [Labweave MCP](https://github.com/founden-bot/labweave-mcp) ![](https://img.shields.io/github/stars/founden-bot/labweave-mcp.svg?cacheSeconds=172800) - Keyless hosted MCP server (`co.labweave/find-a-lab`) and MIT Python CLI (`pip install labweave`) that turns AI research hypotheses into costed wet-lab validation plans across 44 assays, US/EU university core facilities, and 226 commercial CROs.
 - [MLE-agent](https://github.com/MLSysOps/MLE-agent) ![](https://img.shields.io/github/stars/MLSysOps/MLE-agent.svg?cacheSeconds=172800) - Intelligent companion for ML engineering and research integrating arXiv and Papers with Code for automated planning and debugging.
 - [RD-Agent](https://github.com/microsoft/RD-Agent) ![](https://img.shields.io/github/stars/microsoft/RD-Agent.svg?cacheSeconds=172800) - Microsoft's LLM-agent framework for autonomous R&D, covering data science, quant finance, and research-driven software development.
 - [Simply](https://github.com/google-deepmind/simply) ![](https://img.shields.io/github/stars/google-deepmind/simply.svg?cacheSeconds=172800) - Minimal JAX research codebase by Google DeepMind designed for agents to read code, propose ideas, run experiments, and iterate.
 - [STEER](https://github.com/xieyulai/steer) ![](https://img.shields.io/github/stars/xieyulai/steer.svg?cacheSeconds=172800) - AI4R experiment framework for auto-research: connect existing projects and let agents edit code and train under a frozen task/scorer contract with ledgers and audit gates.
-
 ### Figure, Visualization & Design Agents
 
 Tools dedicated to creating publication-quality figures, diagrams, and visual assets.
